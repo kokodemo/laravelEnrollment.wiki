@@ -1,1 +1,1 @@
-Welcome to the laravelEnrollment wiki!
+![Diagrama de flujo](https://cdn.discordapp.com/attachments/769369166867202089/821794161673240607/Enrollment.png)
