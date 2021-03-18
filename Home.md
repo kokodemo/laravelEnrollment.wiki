@@ -1,1 +1,2 @@
-![Diagrama de flujo](https://cdn.discordapp.com/attachments/769369166867202089/821794161673240607/Enrollment.png)
+![Diagrama de flujo 1](https://cdn.discordapp.com/attachments/769369166867202089/821794156690145320/Alumnos.png)
+![Diagrama de flujo 2](https://cdn.discordapp.com/attachments/769369166867202089/821794161673240607/Enrollment.png)
